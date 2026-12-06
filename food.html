@@ -9,24 +9,44 @@
 </head>
 
 <body>
-   <header>
-        <div class="logo">
-    <img src="images/flag.png" alt="Harari Flag">
-    <h2>Discover Harar</h2>
-</div>
-      
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="history.html">History</a>
-            <a href="culture.html">Culture</a>
-            <a href="attractions.html">Attractions</a>
-            <a href="things-to-do.html">Things to Do</a>
-            <a href="food.html">Food & Lifestyle</a>
-            <a href="gallery.html">Gallery</a>
-        </nav>
-    </header>
+<header>
+    <!-- Logo -->
+    <div class="logo">
+        <img src="images/flag.png" alt="Harari Flag">
+        <h2>Discover Harar</h2>
+    </div>
+
+    <!-- Mobile menu checkbox -->
+    <input type="checkbox" id="nav-toggle">
+
+    <!-- Hamburger icon (mobile only) -->
+    <label for="nav-toggle" class="menu-icon">
+        ☰
+    </label>
+
+    <!-- Navigation links -->
+    <nav>
+        <!-- Close button (mobile only) -->
+        <label for="nav-toggle" class="close-icon">
+            &times;
+        </label>
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="history.html">History</a>
+        <a href="culture.html">Culture</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="things-to-do.html">Things to Do</a>
+        <a href="food.html">Food & Lifestyle</a>
+        <a href="gallery.html">Gallery</a>
+    </nav>
+
+    <!-- Dark overlay behind mobile drawer -->
+    <label for="nav-toggle" class="nav-overlay"></label>
+
+</header>
+
 
    
 <main class="food-page">

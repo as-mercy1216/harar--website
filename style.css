@@ -1570,3 +1570,121 @@ footer p {
     }
 
 }
+
+/* ================================= */
+/* MOBILE HAMBURGER MENU */
+/* ================================= */
+
+/* Hide mobile controls on desktop */
+#nav-toggle,
+.menu-icon,
+.close-icon,
+.nav-overlay {
+    display: none;
+}
+
+/* MOBILE ONLY */
+@media screen and (max-width: 768px) {
+
+    /* Header */
+    header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Hamburger icon */
+    .menu-icon {
+        display: block;
+        font-size: 32px;
+        color: #F5EBDD;
+        cursor: pointer;
+        margin-left: auto;
+    }
+
+    /* Hide checkbox */
+    #nav-toggle {
+        display: none;
+    }
+
+    /* Navigation drawer */
+    header nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+
+        width: 280px;
+        max-width: 85%;
+        height: 100vh;
+
+        background: linear-gradient(
+            160deg,
+            #172B2B,
+            #263F35,
+            #008751
+        );
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 22px;
+
+        padding: 75px 30px;
+
+        z-index: 1002;
+
+        transform: translateX(100%);
+        transition: transform 0.35s ease;
+    }
+
+    /* Open navigation */
+    #nav-toggle:checked ~ nav {
+        transform: translateX(0);
+    }
+
+    /* Navigation links */
+    header nav a {
+        display: block;
+        color: #F5EBDD;
+        font-size: 18px;
+        text-decoration: none;
+    }
+
+    /* Close icon */
+    .close-icon {
+        display: block;
+        position: absolute;
+        top: 15px;
+        right: 25px;
+
+        font-size: 35px;
+        color: #F5EBDD;
+        cursor: pointer;
+    }
+
+    /* Background overlay */
+    .nav-overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+
+        background: rgba(0, 0, 0, 0.55);
+
+        z-index: 1001;
+        opacity: 0;
+        visibility: hidden;
+
+        transition: 0.3s ease;
+    }
+
+    /* Show overlay */
+    #nav-toggle:checked ~ .nav-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+
+}
