@@ -1,0 +1,1554 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #D5EDE2,
+        #B8DCCB,
+        #A5D2BB,
+        #DCEFE5
+    );
+    color: #75452F;
+    line-height: 1.7;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+section h1,
+section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    text-align: center;
+}
+
+/* =========================================================
+   2. HEADER AND NAVIGATION
+========================================================= */
+
+header {
+    background-color:#008751; 
+    color: #F5EBDD;
+    padding: 12px 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #D21034;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #D21034;
+}
+
+.logo h2 {
+    color: #D21034;
+    font-size: 21px;
+    margin: 0;
+    white-space: nowrap;
+    TEXT-DECORATION: underline;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+header nav a {
+    color: #D21034;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    position: relative;
+    padding: 3px 0;
+    transition: color 0.3s ease;
+}
+
+header nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #E5BD75;
+    transition: width 0.3s ease;
+}
+
+header nav a:hover {
+    color: #E5BD75;
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+/* =========================================================
+   3. HERITAGE STRIP
+========================================================= */
+
+.heritage-strip {
+    width: 100%;
+    padding: 4px 5%;
+    text-align: left;
+    background-color: #008751;
+    border-bottom: 3px solid #D21034;
+}
+
+.heritage-strip p {
+    color: #D21034;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* =========================================================
+   4. HOME PAGE
+========================================================= */
+
+.home-background {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.50), rgba(0, 0, 0, 0.50)),
+        url("images/Harar Gate at Twilight.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.home-background section {
+    background-color: transparent;
+}
+
+.home-background section h2 {
+    color: #E5BD75;
+}
+
+.home-background section p {
+    color: #F5EBDD;
+}
+
+#home {
+    min-height: 500px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 200px 20px 40px;
+}
+
+#home h1 {
+    max-width: 600px;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: bold;
+    color: #D21034;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+#home p {
+    max-width: 550px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #D21034;
+    line-height: 1.8;
+    margin: 0 auto 25px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+#home a {
+    display: inline-block;
+    background-color: #008751;
+    color: #D21034;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+#home a:hover {
+    background-color: #C49A45;
+    color: #172B2B;
+}
+
+
+
+/* Home page cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+    
+}
+
+.cards article {
+    background: rgba(234, 244, 236, 0.65);
+    backdrop-filter: blur(100px);
+    -webkit-backdrop-filter: blur(20px);
+
+    padding: 22px;
+    border-radius: 8px;
+    border-top: 4px solid #D21034;
+    border-bottom: 4px solid #D21034;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+article h2,
+article h3 {
+    color: #B9653B;
+    margin-bottom: 10px;
+}
+
+article p {
+    text-align: left;
+}
+.discover .cards article,
+.popular .cards article {
+    background-color: rgba(0, 135, 81, 0.55);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(125px);
+
+    padding: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.discover .cards article img,
+.popular .cards article img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+#popular  {
+    color: #D21034;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 52px;
+}
+
+.discover .cards article h3,
+.popular .cards article h3 {
+    color: #D21034;
+    text-align: center;
+     text-decoration: underline;
+    font-weight: bold;
+}
+
+.discover .cards article p,
+.popular .cards article p {
+    color: #D21034;
+    text-align: center;
+}
+
+.activities ul,
+#things-to-do ul {
+    max-width: 750px;
+    margin: 20px auto;
+    padding-left: 25px;
+}
+
+.activities li,
+#things-to-do li {
+    margin-bottom: 12px;
+}
+
+#gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#gallery article {
+    padding: 12px;
+}
+
+#gallery h3 {
+    margin-top: 10px;
+}
+
+.gallery-preview {
+    text-align: center;
+}
+
+.explore-more {
+    background: linear-gradient(110deg, #172B2B, #263F35, #354C3B);
+    text-align: center;
+}
+
+.explore-more h2 {
+    color: #E5BD75;
+}
+
+.explore-more p {
+    color: #F5EBDD;
+}
+
+.explore-more a,
+.popular > a,
+.activities > a,
+.gallery-preview > a,
+.discover article a {
+    display: inline-block;
+    background-color: #305639;
+    color: #F5EBDD;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: 0.3s ease;
+}
+
+.explore-more a:hover,
+.popular > a:hover,
+.activities > a:hover,
+.gallery-preview > a:hover,
+.discover article a:hover {
+    background-color: #C49A45;
+    color: #172B2B;
+}
+
+/* =========================================================
+   5. ABOUT PAGE
+========================================================= */
+
+.about-content {
+    width: 100%;
+    padding: 30px 3%;
+}
+
+.about-row {
+    width: 100%;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.about-text h2 {
+    color: #D21034;
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: left;
+    text-decoration: underline;
+}
+
+.about-text p {
+    max-width: none;
+    color: #D21034;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 0 15px;
+    text-align: justify;
+}
+#map {
+    color: #D21034;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 32px;
+}
+
+.about-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.about-image {
+    width: 100%;
+    min-height: 450px;
+    position: relative;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+
+    /* Soft fade on all four edges */
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    mask-composite: intersect;
+}
+
+iframe {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* =========================================================
+   6. HISTORY PAGE
+========================================================= */
+
+/* History image and text rows */
+.history-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    width: 100%;
+    padding: 45px 5%;
+}
+
+.history-row.reverse {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    background-color: #EAF4EC;
+}
+
+.history-row.reverse .history-image {
+    order: 1;
+}
+
+.history-row.reverse .history-text {
+    order: 2;
+}
+
+.history-text h2 {
+    color: #354C3B;
+    margin-bottom: 18px;
+}
+
+.history-text p {
+    max-width: none;
+    color: #75452F;
+    line-height: 1.8;
+    margin: 0 0 15px;
+    text-align: justify;
+}
+
+.history-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Historical leaders */
+.leaders-section {
+    padding: 50px 4%;
+    background-color: #EAF4EC;
+}
+
+.leaders-section h2 {
+    text-align: center;
+    color: #D21034;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.leaders-intro {
+    max-width: 900px;
+    margin: 0 auto 35px;
+    text-align: center;
+    line-height: 1.8;
+    color: #333333;
+}
+
+.leaders-container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    overflow-x: auto;
+    padding: 10px 5px 20px;
+}
+
+.leader-card {
+    flex: 0 0 220px;
+    min-width: 0;
+    background-color: #FFFFFF;
+    border: 1px solid #DCE8DF;
+    border-top: 5px solid #C93636;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+.leader-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.leader-card h3 {
+    color: #D21034;
+    text-align: center;
+    font-size: 17px;
+    margin: 12px 0;
+}
+
+.leader-work {
+    height: 200px;
+    overflow-y: auto;
+    padding: 12px;
+    background-color: #F3F8F3;
+    border-left: 3px solid #176B45;
+    border-radius: 6px;
+}
+
+.leader-work p {
+    max-width: none;
+    color: #D21034;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: left;
+    margin: 0;
+    word-spacing: 1px;
+}
+
+/* Early history feature */
+.history-feature {
+    padding: 50px 5%;
+    background-color: #EAF4EC;
+}
+
+.history-feature h2 {
+    text-align: center;
+    color: #D21034;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+
+.history-intro,
+.history-ending {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 20px;
+    padding: 0 10px;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+    color: #D21034;
+}
+
+.history-middle {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.history-side-text p {
+    width: 100%;
+    max-width: none;
+    color: #D21034;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+    margin: 0;
+    padding: 0 8px;
+}
+
+.history-center-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 12px;
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+    mask-composite: intersect;
+}
+
+/* Growth of Harar Jugol */
+.jugol-growth {
+    padding: 0 5% 50px;
+    background-color: #EAF4EC;
+    margin-top: 0;
+}
+
+.jugol-growth h2 {
+    text-align: center;
+    color: #D21034;
+    margin: 0 0 35px;
+    text-decoration: underline;
+}
+
+.jugol-row {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 35px;
+}
+
+.jugol-image img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+
+    /* Soft fade on all four edges */
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    mask-composite: intersect;
+}
+
+.jugol-text h3 {
+    color: #D21034;
+    margin-bottom: 12px;
+    text-decoration: underline;
+}
+
+.jugol-text p {
+    max-width: none;
+    color: #D21034;
+    text-align: justify;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* Other history content */
+.history-combined {
+    padding: 40px 5%;
+    background-color: #EAF4EC;
+}
+
+.history-combined h2 {
+    text-align: center;
+    color: #D21034;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.history-combined-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.history-combined-text h3 {
+    color: #D21034;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+.history-combined-text p {
+    max-width: none;
+    color: #D21034;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+
+.history-combined-images {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.history-combined-images img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+
+    /* Soft fade on all four edges */
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 18%, black 82%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+
+    mask-composite: intersect;
+}
+
+.modern-heritage {
+    padding: 20px 5%;
+    background-color: #EAF4EC;
+}
+
+.modern-heritage h2 {
+    text-align: center;
+    color: #D21034;
+    margin-bottom: 15px;
+}
+
+.modern-heritage p {
+    max-width: none;
+    color: #D21034;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.modern-heritage-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    -webkit-mask-image:
+        linear-gradient(to right, transparent, black 8%, black 92%, transparent),
+        linear-gradient(to bottom, transparent, black 8%, black 92%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent, black 8%, black 92%, transparent),
+        linear-gradient(to bottom, transparent, black 8%, black 92%, transparent);
+    mask-composite: intersect;
+}
+
+/* =========================================================
+   7. CULTURE PAGE
+========================================================= */
+
+.culture-intro {
+    text-align: center;
+    color: #B22222;
+    padding: 20px 5%;
+    margin: 0 auto 10px;
+    text-decoration: underline;
+}
+
+.culture-topic {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 5%;
+    background-color: #EAF4EC;
+    border-bottom: 3px solid #B22222;
+}
+
+.culture-topic:nth-of-type(even) {
+    background-color: #F5EBDD;
+}
+
+.culture-text {
+    text-align: center;
+}
+
+.culture-text h2 {
+    color: #B22222;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.culture-text p {
+    max-width: none;
+    color: #D21034;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.culture-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    -webkit-mask-image:
+        linear-gradient(to right, transparent, black 8%, black 92%, transparent),
+        linear-gradient(to bottom, transparent, black 8%, black 92%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image:
+        linear-gradient(to right, transparent, black 8%, black 92%, transparent),
+        linear-gradient(to bottom, transparent, black 8%, black 92%, transparent);
+    mask-composite: intersect;
+}
+
+/* =========================================================
+   8. ATTRACTIONS PAGE
+========================================================= */
+
+.attractions-title {
+    text-align: center;
+    color: #B22222;
+    width: fit-content;
+    margin: 30px auto 15px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #B22222;
+}
+
+.attractions-intro {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px 5% 25px;
+    text-align: center;
+    line-height: 1.8;
+    color: #333333;
+}
+
+.attraction-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    padding: 35px 5%;
+    background-color: #EAF4EC;
+}
+
+.attraction-row:nth-of-type(even) {
+    background-color: #F5EBDD;
+}
+
+.attraction-row.reverse .attraction-image {
+    order: 2;
+}
+
+.attraction-row.reverse .attraction-text {
+    order: 1;
+}
+
+.attraction-text h2 {
+    color: #B22222;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.attraction-text p {
+    max-width: none;
+    color: #D21034;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+    margin: 0;
+}
+
+.attraction-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.attraction-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.attraction-row .attraction-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(to right, #EAF4EC, transparent 25%, transparent 75%, #EAF4EC),
+        linear-gradient(to bottom, #EAF4EC, transparent 25%, transparent 75%, #EAF4EC);
+    filter: blur(3px);
+}
+
+.attraction-row:nth-of-type(even) .attraction-image::after {
+    background:
+        linear-gradient(to right, #F5EBDD, transparent 25%, transparent 75%, #F5EBDD),
+        linear-gradient(to bottom, #F5EBDD, transparent 25%, transparent 75%, #F5EBDD);
+}
+
+/* =========================================================
+   9. THINGS TO DO PAGE
+========================================================= */
+
+.things-page {
+    padding: 35px 5%;
+    background-image: url("images/back.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.things-title {
+    text-align: center;
+    color: #B22222;
+    width: fit-content;
+    margin: 0 auto 15px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #B22222;
+}
+
+.things-intro {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    text-align: center;
+    color: #333333;
+    line-height: 1.8;
+}
+
+.activity-section {
+    max-width: 950px;
+    margin: 0 auto 45px;
+    padding: 20px;
+    background-color: rgba(94, 212, 115, 0.55);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 2px solid #B22222;
+    border-radius: 12px;
+}
+
+.video-frame {
+    border: 5px double #B22222;
+    padding: 10px;
+    background-color: #EAF4EC;
+    border-radius: 8px;
+}
+
+.video-frame iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+.activity-text {
+    padding: 18px 8px 5px;
+}
+
+.activity-text h2 {
+    color: #B22222;
+    text-align: center;
+    margin-bottom: 12px;
+    text-decoration: underline;
+}
+
+.activity-text p {
+    max-width: none;
+    color: #D21034;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+    margin: 0;
+}
+
+/* =========================================================
+   10. FOOD & LIFESTYLE PAGE
+========================================================= */
+
+.food-page {
+    background-color: #90AF96;
+}
+
+.food-title {
+    text-align: center;
+    color: #B22222;
+    padding: 3px;
+    text-decoration: underline;
+    margin: 0;
+    background-color: #E58E65;
+}
+
+/* Food sections */
+.food-section {
+    width: 100%;
+    min-height: 350px;
+    padding: 35px 6%;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    isolation: isolate;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    border: 6px solid #032E04;
+}
+
+/* Blurred background layer only */
+.food-section::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    z-index: -1;
+    background-image: inherit;
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+}
+
+/* Dark overlay */
+.food-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+/* Food background images */
+.foul {
+    background-image: url("images/four(ful).png");
+}
+
+.potato {
+    background-image: url("images/dinich selata.png");
+}
+
+.sweets {
+    background-image: url("images/Baklava and Sweets.png");
+}
+
+.fruits {
+    background-image: url("images/harar fruits.png");
+}
+
+/* Food content */
+.food-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Circular food image */
+.food-circle {
+    width: 280px;
+    height: 280px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid #D20D2A;
+}
+
+.food-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Food text */
+.food-text {
+    flex: 1;
+    color: rgb(247, 246, 238);
+    font-weight: bold;
+}
+
+.food-text h2 {
+    color: #D21034;
+    font-size: 30px;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+.food-text p {
+    max-width: none;
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: justify;
+    margin: 0;
+    text-decoration: underline;
+    color: #008751;
+}
+
+.food-section.reverse .food-content {
+    flex-direction: row-reverse;
+}
+
+/* Lifestyle collage */
+.lifestyle-section {
+    padding: 25px 4%;
+    background-color: #88C688;
+}
+
+
+.lifestyle-top,
+.lifestyle-bottom {
+    width: 100%;
+    height: 350px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.lifestyle-middle {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Keep lifestyle photos clear and sharp */
+.lifestyle-section img {
+    filter: none !important;
+    opacity: 1 !important;
+    box-shadow: none !important;
+    mix-blend-mode: normal !important;
+
+    border: 3px solid #B22222;
+    border-radius: 5px;
+    box-sizing: border-box;
+
+    /* Slight fade on all four edges */
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+
+    mask-composite: intersect;
+}
+
+.lifestyle-top img,
+.lifestyle-bottom img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.lifestyle-middle img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+#lifestyle-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-decoration: underline;
+    color: #D21034;
+}
+
+/* =========================================================
+   11. GALLERY PAGE
+========================================================= */
+
+.gallery-page {
+    padding: 25px 4%;
+    background-color: #86db55;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.gallery-feature {
+    width: 100%;
+    height: 500px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.gallery-feature img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+
+    mask-composite: intersect;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    border-radius: 5px;
+
+    box-shadow: none;
+    filter: none;
+
+    /* Slight fade on all four edges */
+    -webkit-mask-image:
+        linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+        linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+        linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+
+    mask-composite: intersect;
+
+    transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* =========================================================
+   12. FOOTER
+========================================================= */
+
+footer {
+    background-color: #008751;
+    color: #F5EBDD;
+    text-align: center;
+    padding: 4px 5%;
+    border-top: 3px solid #C49A45;
+}
+
+footer h3 {
+    color: #E5BD75;
+    font-size: 18px;
+    margin: 0;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 0;
+}
+
+/* =========================================================
+   13. TABLET RESPONSIVENESS
+========================================================= */
+
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-feature {
+        height: 350px;
+    }
+
+    .lifestyle-top,
+    .lifestyle-bottom {
+        height: 280px;
+    }
+
+    .lifestyle-middle img {
+        height: 220px;
+    }
+}
+
+@media (max-width: 768px) {
+    section {
+        padding: 45px 5%;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-row,
+    .history-row,
+    .history-combined-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-image {
+        min-height: 250px;
+    }
+
+    .about-image img {
+        height: 250px;
+        min-height: 250px;
+    }
+
+    .history-row.reverse .history-image,
+    .history-row.reverse .history-text {
+        order: initial;
+    }
+
+    .history-image img {
+        height: 250px;
+    }
+
+    .history-middle {
+        grid-template-columns: 1fr;
+    }
+
+    .history-center-image {
+        grid-row: 1;
+    }
+
+    .history-center-image img {
+        height: 280px;
+    }
+
+    .jugol-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .culture-topic {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .culture-text {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .culture-image img {
+        height: 180px;
+    }
+
+    .attraction-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 25px 5%;
+    }
+
+    .attraction-row .attraction-image,
+    .attraction-row.reverse .attraction-image {
+        order: 1;
+    }
+
+    .attraction-row .attraction-text,
+    .attraction-row.reverse .attraction-text {
+        order: 2;
+    }
+
+    .attraction-image img {
+        height: 230px;
+    }
+
+    .things-page {
+        padding: 25px 4%;
+        background-attachment: scroll;
+    }
+
+    .activity-section {
+        padding: 12px;
+        margin-bottom: 30px;
+    }
+
+    .video-frame {
+        padding: 6px;
+        border-width: 4px;
+    }
+
+    .activity-text h2 {
+        font-size: 20px;
+    }
+
+    .activity-text p {
+        font-size: 14px;
+    }
+
+    .history-combined-images img {
+        height: 220px;
+    }
+
+    .modern-heritage-image img {
+        height: 230px;
+    }
+}
+
+/* =========================================================
+   14. MOBILE RESPONSIVENESS
+========================================================= */
+
+@media (max-width: 600px) {
+    .food-section {
+        min-height: auto;
+        padding: 30px 20px;
+    }
+
+    .food-content,
+    .food-section.reverse .food-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .food-circle {
+        width: 200px;
+        height: 200px;
+    }
+
+    .food-text h2 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .food-text p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .lifestyle-section {
+        padding: 20px 3%;
+    }
+
+    .lifestyle-top,
+    .lifestyle-bottom {
+        height: 180px;
+    }
+
+    .lifestyle-middle {
+        gap: 8px;
+    }
+
+    .lifestyle-middle img {
+        height: 130px;
+    }
+
+    .lifestyle-title {
+        font-size: 25px;
+    }
+
+    .gallery-page {
+        padding: 12px;
+    }
+
+    .gallery-feature {
+        height: 250px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .gallery-grid img {
+        height: 160px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section h1,
+    section h2 {
+        font-size: 24px;
+    }
+
+    .heritage-strip p {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .leaders-container {
+        display: flex;
+        overflow-x: auto;
+        padding-bottom: 15px;
+    }
+
+    .leader-card {
+        flex: 0 0 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    header nav {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    #home {
+        min-height: 450px;
+        padding: 150px 20px 40px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    .home-background {
+        background-attachment: scroll;
+    }
+}
