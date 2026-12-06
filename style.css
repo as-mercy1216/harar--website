@@ -273,7 +273,7 @@ article p {
     margin-bottom: 20px;
     font-weight: bold;
     text-decoration: underline;
-    font-size: 52px;
+    font-size: 30px;
 }
 
 .discover .cards article h3,
@@ -1558,12 +1558,6 @@ footer p {
     }
 }
 
-
-/* ================================= */
-/* MOBILE HAMBURGER MENU */
-/* ================================= */
-
-/* Hide mobile controls on desktop */
 
 #nav-toggle,
 .menu-icon,
