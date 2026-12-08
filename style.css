@@ -34,9 +34,7 @@ section p {
     text-align: center;
 }
 
-/* =========================================================
-   2. HEADER AND NAVIGATION
-========================================================= */
+/*2. HEADER AND NAVIGATION*/
 
 header {
     background-color:#008751; 
@@ -114,9 +112,7 @@ header nav a:hover::after {
     width: 100%;
 }
 
-/* =========================================================
-   3. HERITAGE STRIP
-========================================================= */
+/* 3. HERITAGE STRIP */
 
 .heritage-strip {
     width: 100%;
@@ -135,9 +131,7 @@ header nav a:hover::after {
     margin: 0;
 }
 
-/* =========================================================
-   4. HOME PAGE
-========================================================= */
+/* 4. HOME PAGE */
 
 .home-background {
     background-image:
@@ -358,9 +352,7 @@ article p {
     color: #172B2B;
 }
 
-/* =========================================================
-   5. ABOUT PAGE
-========================================================= */
+/* 5. ABOUT PAGE*/
 
 .about-content {
     width: 100%;
@@ -443,9 +435,7 @@ iframe {
     border-radius: 10px;
 }
 
-/* =========================================================
-   6. HISTORY PAGE
-========================================================= */
+/* 6. HISTORY PAGE*/
 
 /* History image and text rows */
 .history-row {
@@ -776,9 +766,7 @@ iframe {
     mask-composite: intersect;
 }
 
-/* =========================================================
-   7. CULTURE PAGE
-========================================================= */
+/* 7. CULTURE PAGE */
 
 .culture-intro {
     text-align: center;
@@ -835,9 +823,7 @@ iframe {
     mask-composite: intersect;
 }
 
-/* =========================================================
-   8. ATTRACTIONS PAGE
-========================================================= */
+/* 8. ATTRACTIONS PAGE*/
 
 .attractions-title {
     text-align: center;
@@ -922,9 +908,7 @@ iframe {
         linear-gradient(to bottom, #F5EBDD, transparent 25%, transparent 75%, #F5EBDD);
 }
 
-/* =========================================================
-   9. THINGS TO DO PAGE
-========================================================= */
+/* 9. THINGS TO DO PAGE */
 
 .things-page {
     padding: 35px 5%;
@@ -996,9 +980,7 @@ iframe {
     margin: 0;
 }
 
-/* =========================================================
-   10. FOOD & LIFESTYLE PAGE
-========================================================= */
+/* 10. FOOD & LIFESTYLE PAGE*/
 
 .food-page {
     background-color: #90AF96;
@@ -1194,9 +1176,7 @@ iframe {
     color: #D21034;
 }
 
-/* =========================================================
-   11. GALLERY PAGE
-========================================================= */
+/* 11. GALLERY PAGE*/
 
 .gallery-page {
     padding: 25px 4%;
@@ -1268,9 +1248,7 @@ iframe {
     transform: scale(1.03);
 }
 
-/* =========================================================
-   12. FOOTER
-========================================================= */
+/* 12. FOOTER*/
 
 footer {
     background-color: #008751;
@@ -1291,9 +1269,7 @@ footer p {
     margin: 0;
 }
 
-/* =========================================================
-   13. TABLET RESPONSIVENESS
-========================================================= */
+/* 13. TABLET RESPONSIVENESS */
 
 @media (max-width: 900px) {
     .gallery-grid {
@@ -1431,9 +1407,7 @@ footer p {
     }
 }
 
-/* =========================================================
-   14. MOBILE RESPONSIVENESS
-========================================================= */
+/*  14. MOBILE RESPONSIVENESS*/
 
 /* ================================= */
 /* MOBILE RESPONSIVE DESIGN */
