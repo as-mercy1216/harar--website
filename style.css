@@ -7,13 +7,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(
-        135deg,
-        #D5EDE2,
-        #B8DCCB,
-        #A5D2BB,
-        #DCEFE5
-    );
+    background-color: #e4efbf;
     color: #75452F;
     line-height: 1.7;
 }
@@ -37,9 +31,9 @@ section p {
 /*2. HEADER AND NAVIGATION*/
 
 header {
-    background-color:#008751; 
+    background-color:#e5dea4; 
     color: #F5EBDD;
-    padding: 12px 3%;
+    padding: 3px 3%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -48,7 +42,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    border-bottom: 2px solid #D21034;
+    border-bottom: 2px solid #65441c;
     box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
 }
 
@@ -64,11 +58,11 @@ header {
     height: 48px;
     border-radius: 50%;
     object-fit: cover;
-    border: 2px solid #D21034;
+    border: 2px solid #65441c;
 }
 
 .logo h2 {
-    color: #D21034;
+    color: #020202;
     font-size: 21px;
     margin: 0;
     white-space: nowrap;
@@ -84,7 +78,7 @@ header nav {
 }
 
 header nav a {
-    color: #D21034;
+    color: #573205;
     text-decoration: none;
     font-size: 14px;
     font-weight: bold;
@@ -118,12 +112,12 @@ header nav a:hover::after {
     width: 100%;
     padding: 4px 5%;
     text-align: left;
-    background-color: #008751;
-    border-bottom: 3px solid #D21034;
+    background-color: #634f11;
+    border-bottom: 3px solid #65441c;
 }
 
 .heritage-strip p {
-    color: #D21034;
+    color: #ece2e4;
     font-weight: bold;
     font-size: 12px;
     letter-spacing: 3px;
@@ -171,7 +165,7 @@ header nav a:hover::after {
     font-family: Georgia, serif;
     font-size: 38px;
     font-weight: bold;
-    color: #D21034;
+    color: #c3c47f;
     margin-bottom: 10px;
     letter-spacing: 1px;
     text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
@@ -181,7 +175,7 @@ header nav a:hover::after {
     max-width: 550px;
     font-size: 20px;
     font-weight: bold;
-    color: #D21034;
+    color: #c3c47f;
     line-height: 1.8;
     margin: 0 auto 25px;
     text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
@@ -189,8 +183,8 @@ header nav a:hover::after {
 
 #home a {
     display: inline-block;
-    background-color: #008751;
-    color: #D21034;
+    background-color: #d6a262;
+    color: #020202;
     padding: 12px 25px;
     text-decoration: none;
     border-radius: 5px;
@@ -216,12 +210,12 @@ header nav a:hover::after {
 .cards article {
     background: rgba(234, 244, 236, 0.65);
     backdrop-filter: blur(100px);
-    -webkit-backdrop-filter: blur(20px);
+    
 
     padding: 22px;
     border-radius: 8px;
-    border-top: 4px solid #D21034;
-    border-bottom: 4px solid #D21034;
+    border-top: 4px solid #e1982b;
+    border-bottom: 4px solid #e1982b;
 
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -242,9 +236,9 @@ article p {
 }
 .discover .cards article,
 .popular .cards article {
-    background-color: rgba(0, 135, 81, 0.55);
-    backdrop-filter: blur(1px);
-    -webkit-backdrop-filter: blur(125px);
+    background-color: rgba(42, 61, 42, 0.35);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(10px);
 
     padding: 20px;
     border-radius: 10px;
@@ -262,7 +256,7 @@ article p {
     margin-bottom: 15px;
 }
 #popular  {
-    color: #D21034;
+    color: #c3c47f;
     text-align: center;
     margin-bottom: 20px;
     font-weight: bold;
@@ -272,7 +266,7 @@ article p {
 
 .discover .cards article h3,
 .popular .cards article h3 {
-    color: #D21034;
+    color: #c3c47f;
     text-align: center;
      text-decoration: underline;
     font-weight: bold;
@@ -280,7 +274,7 @@ article p {
 
 .discover .cards article p,
 .popular .cards article p {
-    color: #D21034;
+    color: #c3c47f;
     text-align: center;
 }
 
@@ -334,7 +328,7 @@ article p {
 .gallery-preview > a,
 .discover article a {
     display: inline-block;
-    background-color: #305639;
+    background-color: #a3920f;
     color: #F5EBDD;
     padding: 10px 20px;
     text-decoration: none;
@@ -357,6 +351,7 @@ article p {
 .about-content {
     width: 100%;
     padding: 30px 3%;
+    background-color: #e4efbf;
 }
 
 .about-row {
@@ -370,7 +365,7 @@ article p {
 }
 
 .about-text h2 {
-    color: #D21034;
+    color: #4d2307;
     font-size: 28px;
     margin-bottom: 20px;
     text-align: left;
@@ -379,14 +374,14 @@ article p {
 
 .about-text p {
     max-width: none;
-    color: #D21034;
+    color: #472907;
     font-size: 16px;
     line-height: 1.8;
     margin: 0 0 15px;
     text-align: justify;
 }
 #map {
-    color: #D21034;
+    color: #ab4a0a;
     text-align: center;
     margin-bottom: 20px;
     font-weight: bold;
@@ -435,9 +430,9 @@ iframe {
     border-radius: 10px;
 }
 
-/* 6. HISTORY PAGE*/
 
 /* History image and text rows */
+
 .history-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -450,7 +445,7 @@ iframe {
 .history-row.reverse {
     grid-template-columns: 1fr 1.2fr;
     gap: 40px;
-    background-color: #EAF4EC;
+    background-color: #e4efbf;
 }
 
 .history-row.reverse .history-image {
@@ -485,12 +480,12 @@ iframe {
 /* Historical leaders */
 .leaders-section {
     padding: 50px 4%;
-    background-color: #EAF4EC;
+    background-color: #8a835f;
 }
 
 .leaders-section h2 {
     text-align: center;
-    color: #D21034;
+    color: #3c1e09;
     margin-bottom: 15px;
     text-decoration: underline;
 }
@@ -514,9 +509,9 @@ iframe {
 .leader-card {
     flex: 0 0 220px;
     min-width: 0;
-    background-color: #FFFFFF;
+    background-color: #c4ab33;
     border: 1px solid #DCE8DF;
-    border-top: 5px solid #C93636;
+    border-top: 5px solid #675305;
     border-radius: 10px;
     padding: 12px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
@@ -530,7 +525,7 @@ iframe {
 }
 
 .leader-card h3 {
-    color: #D21034;
+    color: #3c1e09;
     text-align: center;
     font-size: 17px;
     margin: 12px 0;
@@ -540,14 +535,14 @@ iframe {
     height: 200px;
     overflow-y: auto;
     padding: 12px;
-    background-color: #F3F8F3;
-    border-left: 3px solid #176B45;
+    background-color: #e8db98;
+    border-left: 3px solid #675305;
     border-radius: 6px;
 }
 
 .leader-work p {
     max-width: none;
-    color: #D21034;
+    color: #3c1e09;
     font-size: 14px;
     line-height: 1.8;
     text-align: left;
@@ -558,14 +553,14 @@ iframe {
 /* Early history feature */
 .history-feature {
     padding: 50px 5%;
-    background-color: #EAF4EC;
+    background-color: #d4ca9c;
 }
 
 .history-feature h2 {
     text-align: center;
-    color: #D21034;
+    color: #3c1e09;
     margin-bottom: 20px;
-    text-decoration: underline;
+text-decoration: none;
 }
 
 .history-intro,
@@ -577,7 +572,7 @@ iframe {
     font-size: 15px;
     line-height: 1.9;
     text-align: justify;
-    color: #D21034;
+    color: #3c1e09;
 }
 
 .history-middle {
@@ -590,7 +585,7 @@ iframe {
 .history-side-text p {
     width: 100%;
     max-width: none;
-    color: #D21034;
+    color: #3c1e09;
     font-size: 15px;
     line-height: 1.9;
     text-align: justify;
@@ -616,13 +611,13 @@ iframe {
 /* Growth of Harar Jugol */
 .jugol-growth {
     padding: 0 5% 50px;
-    background-color: #EAF4EC;
+    background-color: #c5bc8d;
     margin-top: 0;
 }
 
 .jugol-growth h2 {
     text-align: center;
-    color: #D21034;
+    color: #3c1e09;
     margin: 0 0 35px;
     text-decoration: underline;
 }
@@ -657,14 +652,14 @@ iframe {
 }
 
 .jugol-text h3 {
-    color: #D21034;
+    color: #3c1e09;
     margin-bottom: 12px;
     text-decoration: underline;
 }
 
 .jugol-text p {
     max-width: none;
-    color: #D21034;
+    color: #3c1e09;
     text-align: justify;
     line-height: 1.9;
     margin: 0;
@@ -673,12 +668,12 @@ iframe {
 /* Other history content */
 .history-combined {
     padding: 40px 5%;
-    background-color: #EAF4EC;
+    background-color: #a89d67;
 }
 
 .history-combined h2 {
     text-align: center;
-    color: #D21034;
+    color: #3c1e09;
     margin-bottom: 15px;
     text-decoration: underline;
 }
@@ -691,14 +686,14 @@ iframe {
 }
 
 .history-combined-text h3 {
-    color: #D21034;
+    color: #3c1e09;
     margin-bottom: 10px;
     text-decoration: underline;
 }
 
 .history-combined-text p {
     max-width: none;
-    color: #D21034;
+    color: #3c1e09;
     line-height: 1.9;
     text-align: justify;
     margin-bottom: 25px;
@@ -733,18 +728,18 @@ iframe {
 
 .modern-heritage {
     padding: 20px 5%;
-    background-color: #EAF4EC;
+    background-color: #c4b775;
 }
 
 .modern-heritage h2 {
     text-align: center;
-    color: #D21034;
+    color: #3c1e09;
     margin-bottom: 15px;
 }
 
 .modern-heritage p {
     max-width: none;
-    color: #D21034;
+    color: #3c1e09;
     font-size: 15px;
     line-height: 1.9;
     text-align: justify;
@@ -765,12 +760,15 @@ iframe {
         linear-gradient(to bottom, transparent, black 8%, black 92%, transparent);
     mask-composite: intersect;
 }
+.history-page  {
+    background-color: #e4efbf;
+}
 
 /* 7. CULTURE PAGE */
 
 .culture-intro {
     text-align: center;
-    color: #B22222;
+    color: #3c1e09;
     padding: 20px 5%;
     margin: 0 auto 10px;
     text-decoration: underline;
@@ -782,8 +780,8 @@ iframe {
     align-items: center;
     gap: 25px;
     padding: 30px 5%;
-    background-color: #EAF4EC;
-    border-bottom: 3px solid #B22222;
+    background-color: #c9ca7c;
+    border-bottom: 3px solid #3b0b0b;
 }
 
 .culture-topic:nth-of-type(even) {
@@ -795,14 +793,14 @@ iframe {
 }
 
 .culture-text h2 {
-    color: #B22222;
+    color: #330c0c;
     margin-bottom: 15px;
     text-decoration: underline;
 }
 
 .culture-text p {
     max-width: none;
-    color: #D21034;
+    color: #3c1e09;
     font-size: 15px;
     line-height: 1.9;
     text-align: justify;
@@ -827,11 +825,11 @@ iframe {
 
 .attractions-title {
     text-align: center;
-    color: #B22222;
+    color: #3c1e09;
     width: fit-content;
     margin: 30px auto 15px;
     padding-bottom: 10px;
-    border-bottom: 3px solid #B22222;
+    border-bottom: 3px solid #3c1e09;
 }
 
 .attractions-intro {
@@ -849,11 +847,11 @@ iframe {
     align-items: center;
     gap: 40px;
     padding: 35px 5%;
-    background-color: #EAF4EC;
+    background-color: #d6cc82;
 }
 
 .attraction-row:nth-of-type(even) {
-    background-color: #F5EBDD;
+    background-color: #e6d8bf;
 }
 
 .attraction-row.reverse .attraction-image {
@@ -865,14 +863,14 @@ iframe {
 }
 
 .attraction-text h2 {
-    color: #B22222;
+    color: #3c1e09;
     margin-bottom: 15px;
     text-decoration: underline;
 }
 
 .attraction-text p {
     max-width: none;
-    color: #D21034;
+    color: #3c1e09;
     font-size: 15px;
     line-height: 1.9;
     text-align: justify;
@@ -920,11 +918,12 @@ iframe {
 
 .things-title {
     text-align: center;
-    color: #B22222;
+    color: #362b0b;
     width: fit-content;
     margin: 0 auto 15px;
     padding-bottom: 10px;
-    border-bottom: 3px solid #B22222;
+    font-style: oblique;
+    
 }
 
 .things-intro {
@@ -939,17 +938,17 @@ iframe {
     max-width: 950px;
     margin: 0 auto 45px;
     padding: 20px;
-    background-color: rgba(94, 212, 115, 0.55);
+    background-color: rgba(227, 222, 133, 0.55);
     backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border: 2px solid #B22222;
+    -webkit-backdrop-filter: blur(5px);
+    border: 2px solid #4d400d;
     border-radius: 12px;
 }
 
 .video-frame {
-    border: 5px double #B22222;
+    border: 5px double #4d400d;
     padding: 10px;
-    background-color: #EAF4EC;
+    background-color: #6e5309;
     border-radius: 8px;
 }
 
@@ -965,7 +964,7 @@ iframe {
 }
 
 .activity-text h2 {
-    color: #B22222;
+    color: #6e5309;
     text-align: center;
     margin-bottom: 12px;
     text-decoration: underline;
@@ -973,7 +972,7 @@ iframe {
 
 .activity-text p {
     max-width: none;
-    color: #D21034;
+    color: #332705;
     font-size: 15px;
     line-height: 1.9;
     text-align: justify;
@@ -983,16 +982,16 @@ iframe {
 /* 10. FOOD & LIFESTYLE PAGE*/
 
 .food-page {
-    background-color: #90AF96;
+    background-color:  #e6c777;
 }
 
 .food-title {
     text-align: center;
-    color: #B22222;
+    color: #6e5309;
     padding: 3px;
     text-decoration: underline;
     margin: 0;
-    background-color: #E58E65;
+    background-color:  #e6c777;
 }
 
 /* Food sections */
@@ -1008,7 +1007,7 @@ iframe {
     background-size: cover;
     background-position: center;
     overflow: hidden;
-    border: 6px solid #032E04;
+    border: 6px solid #533209;
 }
 
 /* Blurred background layer only */
@@ -1068,7 +1067,7 @@ iframe {
     flex-shrink: 0;
     border-radius: 50%;
     overflow: hidden;
-    border: 5px solid #D20D2A;
+    border: 5px solid #533209;
 }
 
 .food-circle img {
@@ -1086,7 +1085,7 @@ iframe {
 }
 
 .food-text h2 {
-    color: #D21034;
+    color: #e6c777;
     font-size: 30px;
     margin-bottom: 15px;
     text-decoration: underline;
@@ -1099,7 +1098,7 @@ iframe {
     text-align: justify;
     margin: 0;
     text-decoration: underline;
-    color: #008751;
+    color: #e8eea4;
 }
 
 .food-section.reverse .food-content {
@@ -1109,7 +1108,7 @@ iframe {
 /* Lifestyle collage */
 .lifestyle-section {
     padding: 25px 4%;
-    background-color: #88C688;
+    background-color: #e6d08d;
 }
 
 
@@ -1173,14 +1172,14 @@ iframe {
     font-size: 32px;
     margin-bottom: 25px;
     text-decoration: underline;
-    color: #D21034;
+    color: #735905;
 }
 
 /* 11. GALLERY PAGE*/
 
 .gallery-page {
     padding: 25px 4%;
-    background-color: #86db55;
+    background-color: #e5c47c;
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -1251,22 +1250,24 @@ iframe {
 /* 12. FOOTER*/
 
 footer {
-    background-color: #008751;
-    color: #F5EBDD;
+    background-color: #e5dea4;
+    color: #573205;
     text-align: center;
-    padding: 4px 5%;
-    border-top: 3px solid #C49A45;
+   padding: -5px 3%;
+    border-top: 3px solid #654b17;
 }
 
 footer h3 {
-    color: #E5BD75;
+    color: #573205;
     font-size: 18px;
     margin: 0;
 }
 
 footer p {
-    font-size: 12px;
+    font-size: 15px;
     margin: 0;
+    font-style: oblique;
+    font-weight: bold;
 }
 
 /* 13. TABLET RESPONSIVENESS */
@@ -1409,10 +1410,6 @@ footer p {
 
 /*  14. MOBILE RESPONSIVENESS*/
 
-/* ================================= */
-/* MOBILE RESPONSIVE DESIGN */
-/* ================================= */
-
 @media (max-width: 600px) {
 
     .food-section {
@@ -1505,10 +1502,8 @@ footer p {
     }
 }
 
-
-/* ================================= */
 /* SMALL PHONE SCREENS */
-/* ================================= */
+
 
 @media (max-width: 480px) {
 
@@ -1540,10 +1535,8 @@ footer p {
     display: none;
 }
 
-
-/* ================================= */
 /* PHONE NAVIGATION ONLY */
-/* ================================= */
+
 
 @media screen and (max-width: 768px) {
 
@@ -1674,5 +1667,35 @@ footer p {
         opacity: 1;
         visibility: visible;
     }
+    header {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 12px 5%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+}
+
+.logo {
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.logo h2 {
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+.logo img {
+    max-width: 40px;
+    flex-shrink: 0;
+}
+
+.menu-icon {
+    flex-shrink: 0;
+    margin-left: 10px;
+}
 
 }
